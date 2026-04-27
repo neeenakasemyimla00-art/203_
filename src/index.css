@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Bai Jamjuree", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #CE2029;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #810000;
+  --color-on-primary-container: #ffffff;
+  
+  --color-surface-bright: #ffffff;
+  --color-surface-container-low: #fdf2f2;
+  --color-surface-container: #fce8e8;
+  --color-surface-container-high: #f9d5d5;
+  --color-on-surface: #530000;
+  --color-on-surface-variant: #A31A0A;
+  
+  --color-outline: #CE2029;
+  --color-outline-variant: #f9d5d5;
+  
+  --radius-xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface-bright text-on-surface font-sans;
+  }
+}
+
+.soft-shadow {
+  box-shadow: 0 10px 30px -10px rgba(206, 32, 41, 0.15);
+}
